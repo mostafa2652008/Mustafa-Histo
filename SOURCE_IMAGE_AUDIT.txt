@@ -1,0 +1,10 @@
+Source image extraction audit — HistoSpot v1.6
+
+The source PDF contains three broad visual groups:
+1. 50 microscope-view images (the dedicated microscope pages).
+2. 50 matching monitor/display images, paired by specimen and recorded in SOURCE_IMAGE_AUDIT.json.
+3. Additional monitor images on PDF pages 67, 69, 162, 167, 169, 180, 182, 184, and 186, plus 19 electron micrographs on pages 128–146.
+
+Counts in the exam bank: 50 Microscope and 78 Monitor. The 19 electron-micrograph items are still Monitor stations, not microscope stations.
+
+For the 50 matched pairs, SOURCE_IMAGE_AUDIT.json records both exact PDF page numbers and image filenames. Full-page slide captures are cropped to the specimen area where required so the title/footer is not shown in the exam image.

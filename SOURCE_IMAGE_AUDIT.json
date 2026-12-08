@@ -1,0 +1,634 @@
+{
+  "version": "1.6",
+  "source_pdf": "histology-sp-vetquiz.pdf",
+  "microscope_count": 50,
+  "paired_monitor_count": 50,
+  "additional_monitor_count": 9,
+  "electron_monitor_count": 19,
+  "monitor_total": 78,
+  "total_images": 128,
+  "paired_samples": [
+    {
+      "micro_id": "m1",
+      "micro_page": 3,
+      "monitor_id": "s1",
+      "monitor_page": 1,
+      "name": "Loose Connective Tissue",
+      "micro_image": "microscope_01_loose_connective_tissue.jpg",
+      "monitor_image": "monitor_01_loose_connective_tissue.jpg"
+    },
+    {
+      "micro_id": "m2",
+      "micro_page": 6,
+      "monitor_id": "s2",
+      "monitor_page": 4,
+      "name": "Dense Irregular Connective Tissue",
+      "micro_image": "microscope_02_dense_irregular_connective_tissue.jpg",
+      "monitor_image": "monitor_02_dense_irregular_connective_tissue.jpg"
+    },
+    {
+      "micro_id": "m3",
+      "micro_page": 9,
+      "monitor_id": "s3",
+      "monitor_page": 7,
+      "name": "Dense Regular Connective Tissue (Tendon)",
+      "micro_image": "microscope_03_dense_regular_connective_tissue_tendon.jpg",
+      "monitor_image": "monitor_03_dense_regular_connective_tissue_tendon.jpg"
+    },
+    {
+      "micro_id": "m4",
+      "micro_page": 12,
+      "monitor_id": "s4",
+      "monitor_page": 10,
+      "name": "Reticular Tissue",
+      "micro_image": "microscope_04_reticular_tissue.jpg",
+      "monitor_image": "monitor_04_reticular_tissue.jpg"
+    },
+    {
+      "micro_id": "m5",
+      "micro_page": 15,
+      "monitor_id": "s5",
+      "monitor_page": 13,
+      "name": "Mucous Connective Tissue",
+      "micro_image": "microscope_05_mucous_connective_tissue.jpg",
+      "monitor_image": "monitor_05_mucous_connective_tissue.jpg"
+    },
+    {
+      "micro_id": "m6",
+      "micro_page": 18,
+      "monitor_id": "s6",
+      "monitor_page": 16,
+      "name": "Pigment Cells",
+      "micro_image": "microscope_06_pigment_cells.jpg",
+      "monitor_image": "monitor_06_pigment_cells.jpg"
+    },
+    {
+      "micro_id": "m7",
+      "micro_page": 21,
+      "monitor_id": "s7",
+      "monitor_page": 19,
+      "name": "White Adipose Tissue",
+      "micro_image": "microscope_07_white_adipose_tissue.jpg",
+      "monitor_image": "monitor_07_white_adipose_tissue.jpg"
+    },
+    {
+      "micro_id": "m8",
+      "micro_page": 24,
+      "monitor_id": "s8",
+      "monitor_page": 22,
+      "name": "White Fat Cells (H&E)",
+      "micro_image": "microscope_08_white_fat_cells_h_e.jpg",
+      "monitor_image": "monitor_08_white_fat_cells_h_e.jpg"
+    },
+    {
+      "micro_id": "m9",
+      "micro_page": 27,
+      "monitor_id": "s9",
+      "monitor_page": 25,
+      "name": "White Fat Cells (Osmic Acid)",
+      "micro_image": "microscope_09_white_fat_cells_osmic_acid.jpg",
+      "monitor_image": "monitor_09_white_fat_cells_osmic_acid.jpg"
+    },
+    {
+      "micro_id": "m10",
+      "micro_page": 30,
+      "monitor_id": "s10",
+      "monitor_page": 28,
+      "name": "Fenestrated Elastic Connective Tissue",
+      "micro_image": "microscope_10_fenestrated_elastic_connective_tissue.jpg",
+      "monitor_image": "monitor_10_fenestrated_elastic_connective_tissue.jpg"
+    },
+    {
+      "micro_id": "m11",
+      "micro_page": 33,
+      "monitor_id": "s11",
+      "monitor_page": 31,
+      "name": "Hyaline Cartilage",
+      "micro_image": "microscope_11_hyaline_cartilage.jpg",
+      "monitor_image": "monitor_11_hyaline_cartilage.jpg"
+    },
+    {
+      "micro_id": "m12",
+      "micro_page": 36,
+      "monitor_id": "s12",
+      "monitor_page": 34,
+      "name": "Elastic Cartilage",
+      "micro_image": "microscope_12_elastic_cartilage.jpg",
+      "monitor_image": "monitor_12_elastic_cartilage.jpg"
+    },
+    {
+      "micro_id": "m13",
+      "micro_page": 39,
+      "monitor_id": "s13",
+      "monitor_page": 37,
+      "name": "Fibrocartilage",
+      "micro_image": "microscope_13_fibrocartilage.jpg",
+      "monitor_image": "monitor_13_fibrocartilage.jpg"
+    },
+    {
+      "micro_id": "m14",
+      "micro_page": 42,
+      "monitor_id": "s14",
+      "monitor_page": 40,
+      "name": "Spongy Bone",
+      "micro_image": "microscope_14_spongy_bone.jpg",
+      "monitor_image": "monitor_14_spongy_bone.jpg"
+    },
+    {
+      "micro_id": "m15",
+      "micro_page": 45,
+      "monitor_id": "s15",
+      "monitor_page": 43,
+      "name": "Compact Bone (L.S)",
+      "micro_image": "microscope_15_compact_bone_l_s.jpg",
+      "monitor_image": "monitor_15_compact_bone_l_s.jpg"
+    },
+    {
+      "micro_id": "m16",
+      "micro_page": 48,
+      "monitor_id": "s16",
+      "monitor_page": 46,
+      "name": "Skeletal Muscle",
+      "micro_image": "microscope_16_skeletal_muscle.jpg",
+      "monitor_image": "monitor_16_skeletal_muscle.jpg"
+    },
+    {
+      "micro_id": "m17",
+      "micro_page": 51,
+      "monitor_id": "s17",
+      "monitor_page": 49,
+      "name": "Cardiac Muscle",
+      "micro_image": "microscope_17_cardiac_muscle.jpg",
+      "monitor_image": "monitor_17_cardiac_muscle.jpg"
+    },
+    {
+      "micro_id": "m18",
+      "micro_page": 54,
+      "monitor_id": "s18",
+      "monitor_page": 52,
+      "name": "Smooth Muscle",
+      "micro_image": "microscope_18_smooth_muscle.jpg",
+      "monitor_image": "monitor_18_smooth_muscle.jpg"
+    },
+    {
+      "micro_id": "m19",
+      "micro_page": 57,
+      "monitor_id": "s19",
+      "monitor_page": 55,
+      "name": "Simple Columnar Epithelium",
+      "micro_image": "microscope_19_simple_columnar_epithelium.jpg",
+      "monitor_image": "monitor_19_simple_columnar_epithelium.jpg"
+    },
+    {
+      "micro_id": "m20",
+      "micro_page": 60,
+      "monitor_id": "s20",
+      "monitor_page": 58,
+      "name": "Pseudostratified Columnar Epithelium with Goblet Cells",
+      "micro_image": "microscope_20_pseudostratified_columnar_epithelium_with_goblet_cells.jpg",
+      "monitor_image": "monitor_20_pseudostratified_columnar_epithelium_with_goblet_cells.jpg"
+    },
+    {
+      "micro_id": "m21",
+      "micro_page": 63,
+      "monitor_id": "s21",
+      "monitor_page": 61,
+      "name": "Stratified Squamous Non-Keratinized Epithelium",
+      "micro_image": "microscope_21_stratified_squamous_non_keratinized_epithelium.jpg",
+      "monitor_image": "monitor_21_stratified_squamous_non_keratinized_epithelium.jpg"
+    },
+    {
+      "micro_id": "m22",
+      "micro_page": 66,
+      "monitor_id": "s22",
+      "monitor_page": 64,
+      "name": "Stratified Squamous Keratinized Epithelium",
+      "micro_image": "microscope_22_stratified_squamous_keratinized_epithelium.jpg",
+      "monitor_image": "monitor_22_stratified_squamous_keratinized_epithelium.jpg"
+    },
+    {
+      "micro_id": "m23",
+      "micro_page": 73,
+      "monitor_id": "s23",
+      "monitor_page": 71,
+      "name": "Transitional Epithelium (1)",
+      "micro_image": "microscope_23_transitional_epithelium_1.jpg",
+      "monitor_image": "monitor_23_transitional_epithelium_1.jpg"
+    },
+    {
+      "micro_id": "m24",
+      "micro_page": 76,
+      "monitor_id": "s24",
+      "monitor_page": 74,
+      "name": "Transitional Epithelium (2)",
+      "micro_image": "microscope_24_transitional_epithelium_2.jpg",
+      "monitor_image": "monitor_24_transitional_epithelium_2.jpg"
+    },
+    {
+      "micro_id": "m25",
+      "micro_page": 79,
+      "monitor_id": "s25",
+      "monitor_page": 77,
+      "name": "Simple Squamous Epithelium",
+      "micro_image": "microscope_25_simple_squamous_epithelium.jpg",
+      "monitor_image": "monitor_25_simple_squamous_epithelium.jpg"
+    },
+    {
+      "micro_id": "m26",
+      "micro_page": 82,
+      "monitor_id": "s26",
+      "monitor_page": 80,
+      "name": "Simple Cuboidal Epithelium",
+      "micro_image": "microscope_26_simple_cuboidal_epithelium.jpg",
+      "monitor_image": "monitor_26_simple_cuboidal_epithelium.jpg"
+    },
+    {
+      "micro_id": "m27",
+      "micro_page": 85,
+      "monitor_id": "s27",
+      "monitor_page": 83,
+      "name": "Goblet Cells (1)",
+      "micro_image": "microscope_27_goblet_cells_1.jpg",
+      "monitor_image": "monitor_27_goblet_cells_1.jpg"
+    },
+    {
+      "micro_id": "m28",
+      "micro_page": 88,
+      "monitor_id": "s28",
+      "monitor_page": 86,
+      "name": "Goblet Cells (2)",
+      "micro_image": "microscope_28_goblet_cells_2.jpg",
+      "monitor_image": "monitor_28_goblet_cells_2.jpg"
+    },
+    {
+      "micro_id": "m29",
+      "micro_page": 91,
+      "monitor_id": "s29",
+      "monitor_page": 89,
+      "name": "Serous Gland (1)",
+      "micro_image": "microscope_29_serous_gland_1.jpg",
+      "monitor_image": "monitor_29_serous_gland_1.jpg"
+    },
+    {
+      "micro_id": "m30",
+      "micro_page": 94,
+      "monitor_id": "s30",
+      "monitor_page": 92,
+      "name": "Serous Gland (2)",
+      "micro_image": "microscope_30_serous_gland_2.jpg",
+      "monitor_image": "monitor_30_serous_gland_2.jpg"
+    },
+    {
+      "micro_id": "m31",
+      "micro_page": 97,
+      "monitor_id": "s31",
+      "monitor_page": 95,
+      "name": "Mucous Gland (1)",
+      "micro_image": "microscope_31_mucous_gland_1.jpg",
+      "monitor_image": "monitor_31_mucous_gland_1.jpg"
+    },
+    {
+      "micro_id": "m32",
+      "micro_page": 100,
+      "monitor_id": "s32",
+      "monitor_page": 98,
+      "name": "Mucous Gland (2)",
+      "micro_image": "microscope_32_mucous_gland_2.jpg",
+      "monitor_image": "monitor_32_mucous_gland_2.jpg"
+    },
+    {
+      "micro_id": "m33",
+      "micro_page": 103,
+      "monitor_id": "s33",
+      "monitor_page": 101,
+      "name": "Mixed Gland (1)",
+      "micro_image": "microscope_33_mixed_gland_1.jpg",
+      "monitor_image": "monitor_33_mixed_gland_1.jpg"
+    },
+    {
+      "micro_id": "m34",
+      "micro_page": 106,
+      "monitor_id": "s34",
+      "monitor_page": 104,
+      "name": "Mixed Gland (2)",
+      "micro_image": "microscope_34_mixed_gland_2.jpg",
+      "monitor_image": "monitor_34_mixed_gland_2.jpg"
+    },
+    {
+      "micro_id": "m35",
+      "micro_page": 109,
+      "monitor_id": "s35",
+      "monitor_page": 107,
+      "name": "Autonomic Ganglia",
+      "micro_image": "microscope_35_autonomic_ganglia.jpg",
+      "monitor_image": "monitor_35_autonomic_ganglia.jpg"
+    },
+    {
+      "micro_id": "m36",
+      "micro_page": 112,
+      "monitor_id": "s36",
+      "monitor_page": 110,
+      "name": "Cerebrospinal Ganglia",
+      "micro_image": "microscope_36_cerebrospinal_ganglia.jpg",
+      "monitor_image": "monitor_36_cerebrospinal_ganglia.jpg"
+    },
+    {
+      "micro_id": "m37",
+      "micro_page": 115,
+      "monitor_id": "s37",
+      "monitor_page": 113,
+      "name": "Cerebellar Cortex",
+      "micro_image": "microscope_37_cerebellar_cortex.jpg",
+      "monitor_image": "monitor_37_cerebellar_cortex.jpg"
+    },
+    {
+      "micro_id": "m38",
+      "micro_page": 118,
+      "monitor_id": "s38",
+      "monitor_page": 116,
+      "name": "Gray Matter of Spinal Cord",
+      "micro_image": "microscope_38_gray_matter_of_spinal_cord.jpg",
+      "monitor_image": "monitor_38_gray_matter_of_spinal_cord.jpg"
+    },
+    {
+      "micro_id": "m39",
+      "micro_page": 121,
+      "monitor_id": "s39",
+      "monitor_page": 119,
+      "name": "White Matter of Spinal Cord",
+      "micro_image": "microscope_39_white_matter_of_spinal_cord.jpg",
+      "monitor_image": "monitor_39_white_matter_of_spinal_cord.jpg"
+    },
+    {
+      "micro_id": "m40",
+      "micro_page": 124,
+      "monitor_id": "s40",
+      "monitor_page": 122,
+      "name": "Peripheral Nerve Trunk (L.S)",
+      "micro_image": "microscope_40_peripheral_nerve_trunk_l_s.jpg",
+      "monitor_image": "monitor_40_peripheral_nerve_trunk_l_s.jpg"
+    },
+    {
+      "micro_id": "m41",
+      "micro_page": 127,
+      "monitor_id": "s41",
+      "monitor_page": 125,
+      "name": "Lamellar Corpuscle",
+      "micro_image": "microscope_41_lamellar_corpuscle.jpg",
+      "monitor_image": "monitor_41_lamellar_corpuscle.jpg"
+    },
+    {
+      "micro_id": "m42",
+      "micro_page": 149,
+      "monitor_id": "s42",
+      "monitor_page": 147,
+      "name": "Active Mammary Gland",
+      "micro_image": "microscope_42_active_mammary_gland.jpg",
+      "monitor_image": "monitor_42_active_mammary_gland.jpg"
+    },
+    {
+      "micro_id": "m43",
+      "micro_page": 152,
+      "monitor_id": "s43",
+      "monitor_page": 150,
+      "name": "Skin",
+      "micro_image": "microscope_43_skin.jpg",
+      "monitor_image": "monitor_43_skin.jpg"
+    },
+    {
+      "micro_id": "m44",
+      "micro_page": 155,
+      "monitor_id": "s44",
+      "monitor_page": 153,
+      "name": "Purkinje Fibers in the Heart Wall",
+      "micro_image": "microscope_44_purkinje_fibers_in_the_heart_wall.jpg",
+      "monitor_image": "monitor_44_purkinje_fibers_in_the_heart_wall.jpg"
+    },
+    {
+      "micro_id": "m45",
+      "micro_page": 158,
+      "monitor_id": "s45",
+      "monitor_page": 156,
+      "name": "Large-Sized Artery",
+      "micro_image": "microscope_45_large_sized_artery.jpg",
+      "monitor_image": "monitor_45_large_sized_artery.jpg"
+    },
+    {
+      "micro_id": "m46",
+      "micro_page": 161,
+      "monitor_id": "s46",
+      "monitor_page": 159,
+      "name": "Large-Sized Vein",
+      "micro_image": "microscope_46_large_sized_vein.jpg",
+      "monitor_image": "monitor_46_large_sized_vein.jpg"
+    },
+    {
+      "micro_id": "m47",
+      "micro_page": 166,
+      "monitor_id": "s47",
+      "monitor_page": 164,
+      "name": "Blood of Tylopoda (Camel)",
+      "micro_image": "microscope_47_blood_of_tylopoda_camel.jpg",
+      "monitor_image": "monitor_47_blood_of_tylopoda_camel.jpg"
+    },
+    {
+      "micro_id": "m48",
+      "micro_page": 173,
+      "monitor_id": "s48",
+      "monitor_page": 171,
+      "name": "RBCs of Mammals",
+      "micro_image": "microscope_48_rbcs_of_mammals.jpg",
+      "monitor_image": "monitor_48_rbcs_of_mammals.jpg"
+    },
+    {
+      "micro_id": "m49",
+      "micro_page": 176,
+      "monitor_id": "s49",
+      "monitor_page": 174,
+      "name": "RBCs of Camels",
+      "micro_image": "microscope_49_rbcs_of_camels.jpg",
+      "monitor_image": "monitor_49_rbcs_of_camels.jpg"
+    },
+    {
+      "micro_id": "m50",
+      "micro_page": 179,
+      "monitor_id": "s50",
+      "monitor_page": 177,
+      "name": "RBCs of Birds",
+      "micro_image": "microscope_50_rbcs_of_birds.jpg",
+      "monitor_image": "monitor_50_rbcs_of_birds.jpg"
+    }
+  ],
+  "additional_monitor_pages": [
+    {
+      "id": "x1",
+      "page": 67,
+      "name": "Stratified Columnar Epithelium",
+      "image": "monitor_extra_01_stratified_columnar_epithelium.jpg"
+    },
+    {
+      "id": "x2",
+      "page": 69,
+      "name": "Stratified Cuboidal Epithelium",
+      "image": "monitor_extra_02_stratified_cuboidal_epithelium.jpg"
+    },
+    {
+      "id": "x3",
+      "page": 162,
+      "name": "Blood of Amphibian",
+      "image": "monitor_extra_03_blood_of_amphibian.jpg"
+    },
+    {
+      "id": "x4",
+      "page": 167,
+      "name": "Monocyte",
+      "image": "monitor_extra_04_monocyte.jpg"
+    },
+    {
+      "id": "x5",
+      "page": 169,
+      "name": "Lymphocyte",
+      "image": "monitor_extra_05_lymphocyte.jpg"
+    },
+    {
+      "id": "x6",
+      "page": 180,
+      "name": "RBCs of Amphibians",
+      "image": "monitor_extra_06_rbcs_of_amphibians.jpg"
+    },
+    {
+      "id": "x7",
+      "page": 182,
+      "name": "Neutrophil",
+      "image": "monitor_extra_07_neutrophil.jpg"
+    },
+    {
+      "id": "x8",
+      "page": 184,
+      "name": "Acidophil",
+      "image": "monitor_extra_08_acidophil.jpg"
+    },
+    {
+      "id": "x9",
+      "page": 186,
+      "name": "Basophil",
+      "image": "monitor_extra_09_basophil.jpg"
+    }
+  ],
+  "electron_pages": [
+    {
+      "id": "e1",
+      "page": 128,
+      "name": "Melanin Pigment (1)",
+      "image": "monitor_melanin_pigment_1.jpg"
+    },
+    {
+      "id": "e2",
+      "page": 129,
+      "name": "Melanin Pigment (2)",
+      "image": "monitor_melanin_pigment_2.jpg"
+    },
+    {
+      "id": "e3",
+      "page": 130,
+      "name": "Hemosiderin",
+      "image": "monitor_hemosiderin.jpg"
+    },
+    {
+      "id": "e4",
+      "page": 131,
+      "name": "Glycogen",
+      "image": "monitor_glycogen.jpg"
+    },
+    {
+      "id": "e5",
+      "page": 132,
+      "name": "Glycogen Inclusion",
+      "image": "monitor_glycogen_inclusion.jpg"
+    },
+    {
+      "id": "e6",
+      "page": 133,
+      "name": "Nucleus",
+      "image": "monitor_nucleus.jpg"
+    },
+    {
+      "id": "e7",
+      "page": 134,
+      "name": "Mitochondria (1)",
+      "image": "monitor_mitochondria_1.jpg"
+    },
+    {
+      "id": "e8",
+      "page": 135,
+      "name": "Mitochondria (2)",
+      "image": "monitor_mitochondria_2.jpg"
+    },
+    {
+      "id": "e9",
+      "page": 136,
+      "name": "Rough Endoplasmic Reticulum (1)",
+      "image": "monitor_rough_er_1.jpg"
+    },
+    {
+      "id": "e10",
+      "page": 137,
+      "name": "Rough Endoplasmic Reticulum (2)",
+      "image": "monitor_rough_er_2.jpg"
+    },
+    {
+      "id": "e11",
+      "page": 138,
+      "name": "Smooth Endoplasmic Reticulum",
+      "image": "monitor_smooth_er.jpg"
+    },
+    {
+      "id": "e12",
+      "page": 139,
+      "name": "Attached Ribosomes",
+      "image": "monitor_attached_ribosomes.jpg"
+    },
+    {
+      "id": "e13",
+      "page": 140,
+      "name": "Free Ribosomes",
+      "image": "monitor_free_ribosomes.jpg"
+    },
+    {
+      "id": "e14",
+      "page": 141,
+      "name": "Golgi Apparatus",
+      "image": "monitor_golgi_apparatus.jpg"
+    },
+    {
+      "id": "e15",
+      "page": 142,
+      "name": "Lysosomes",
+      "image": "monitor_lysosomes.jpg"
+    },
+    {
+      "id": "e16",
+      "page": 143,
+      "name": "Centriole",
+      "image": "monitor_centriole.jpg"
+    },
+    {
+      "id": "e17",
+      "page": 144,
+      "name": "Cilia (1)",
+      "image": "monitor_cilia_1.jpg"
+    },
+    {
+      "id": "e18",
+      "page": 145,
+      "name": "Cilia (2)",
+      "image": "monitor_cilia_2.jpg"
+    },
+    {
+      "id": "e19",
+      "page": 146,
+      "name": "Microtubules",
+      "image": "monitor_microtubules.jpg"
+    }
+  ]
+}
