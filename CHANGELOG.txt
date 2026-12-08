@@ -1,0 +1,7 @@
+HistoSpot v1.6
+- Rebuilt microscope bank from 50 actual microscope-view pages in the source PDF.
+- Added the matching 50 monitor/display slide images as a separate bank.
+- Added 9 additional monitor/display images found elsewhere in the PDF.
+- Retained 19 electron-micrograph/ultrastructure images as Monitor items.
+- Mock exams remain 20 stations: 10 Microscope + 10 Monitor; exactly 3 Label questions on 3 distinct electron-monitor stations.
+- Added SOURCE_IMAGE_AUDIT.json with exact PDF page mapping.

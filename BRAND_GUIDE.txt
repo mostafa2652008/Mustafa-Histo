@@ -1,0 +1,43 @@
+HISTOSPOT — MINI BRAND GUIDE
+============================
+
+BRAND POSITION
+HistoSpot is the histology module in a student-built Veterinary Practical Series. It is a focused learning identity, not an official university or faculty service.
+
+BRAND PROMISE
+Clear observation. Confident identification. Fair review.
+Version family: HistoSpot 1.4 · Veterinary Practical Series
+Arabic tagline: عينك تلاحظ. وعقلك يميّز.
+
+VISUAL SIGNATURE
+- Primary mark: shield outline with a microscope-inspired line symbol.
+- Wordmark: HISTOSPOT, uppercase, tracked letter spacing.
+- Descriptor: VETERINARY PRACTICAL SERIES.
+- Current subject descriptor: STUDENT PROJECT · CAIRO.
+- Tone: academically credible, calm, focused, modern, and student-friendly.
+
+COLOR TOKENS
+- Midnight: #0B1421
+- Deep slate: #142438
+- Petrol teal: #75D8C2
+- Soft blue: #9BB8ED
+- Brass gold: #D9B978
+- Main text: #EDF4F1
+- Muted text: #9DB2B8
+
+DESIGN RULES
+- Use dark midnight surfaces with subtle petrol/teal light, not loud gradients.
+- Use teal for active actions and progress; brass for assessment structure and important labels; blue for secondary information.
+- Preserve generous spacing, clear station counts, readable Arabic RTL text, and compact English technical labels.
+- Use the shield/microscope mark as the recurring identifier across app screens, study sheets, mock exams, and future modules.
+- Keep question content and source references visually separate from branding.
+
+FUTURE MODULE FAMILY
+- HistoSpot — Histology
+- AnatoSpot — Anatomy
+- PhysioSpot — Physiology
+- PathoSpot — Pathology
+Each module should share the same header, exam flow, results, history, typography, and color tokens while using its own subject accent and symbol.
+
+
+Product note: HistoSpot is the Histology module in the Veterinary Practical Series. Keep the shared dark navy, mint, and warm gold system for future modules (AnatoSpot, PhysioSpot, PathoSpot).
